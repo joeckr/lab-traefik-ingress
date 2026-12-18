@@ -1,0 +1,6 @@
+dependencies:
+- name: traefik-chart
+  repository: oci://dhi.io
+  version: 43.3.1
+digest: sha256:c398fbf2ea6bc93df335b0155dfc36396089ce6e68d1d6fc3de9ef3af746b31d
+generated: "2026-12-18T07:24:10.5585-05:00"
