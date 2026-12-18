@@ -1,12 +1,12 @@
 # Deployment Guide
 
-This repository maintains [`deploy/helm/`](../deploy/helm/) as the Helm wrapper chart overriding the official upstream [`traefik`](https://traefik.github.io/charts) chart (version `42.0.0`, Traefik `v3.7.14`) alongside a root [`compose.yml`](../compose.yml) for fast local Traefik experimentation.
+This repository maintains [`deploy/helm/`](../deploy/helm/) as the Helm wrapper chart overriding the official upstream [`traefik`](oci://dhi.io/traefik-chart) chart (version `42.0.0`, Traefik `v3.7.14`) alongside a root [`compose.yml`](../compose.yml) for fast local Traefik experimentation.
 
 ---
 
 ## 1. Local Container (`compose.yml`)
 
-Use [`compose.yml`](../compose.yml) to spin up Traefik (`traefik:v3.8.0`) locally with Podman Compose without needing a Kubernetes cluster (exposes entrypoint `web` on `:8000` and dashboard/ping on `:8080`):
+Use [`compose.yml`](../compose.yml) to spin up Traefik (`dhi.io/traefik:3.8.3-debian13`) locally with Podman Compose without needing a Kubernetes cluster (exposes entrypoint `web` on `:8000` and dashboard/ping on `:8080`):
 
 ```sh
 # Start Traefik in detached mode

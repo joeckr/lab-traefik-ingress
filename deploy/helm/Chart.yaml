@@ -1,10 +1,11 @@
 apiVersion: v2
 name: ingress-traefik
-description: Helm wrapper chart overriding official Traefik ingress controller
+description: Helm wrapper chart overriding Docker Hardened Images (DHI) Traefik ingress controller
 type: application
 version: 0.1.1
 appVersion: "0.1.1"
 dependencies:
-  - name: traefik
-    version: "42.0.0"
-    repository: "https://traefik.github.io/charts"
+  - name: traefik-chart
+    alias: traefik
+    version: "43.3.1"
+    repository: "oci://dhi.io"
