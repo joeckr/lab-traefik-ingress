@@ -1,4 +1,7 @@
 traefik:
+  # Required when pulling from dhi.io or a private registry
+  imagePullSecrets: []
+
   deployment:
     enabled: true
     kind: DaemonSet
